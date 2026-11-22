@@ -4,4 +4,4 @@ time is the fourth dimension of our universe and unidirectional from the past, t
 
 ## Economical
 
-Time is money. Use money to buy time, like hiring people to do tasks.
+Time is money. Use money to buy time, like hiring people to do tasks which frees up your time for more meaningful purpose.
